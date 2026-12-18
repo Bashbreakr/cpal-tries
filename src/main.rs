@@ -4,7 +4,7 @@ use std::thread;
 
 mod device_setup;
 mod record;
-// mod playback;
+mod playback;
 
 fn main() {
     let (device, target_config) = device_setup::x32_setup(device_setup::StreamType::Input);
