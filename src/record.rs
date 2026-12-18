@@ -34,7 +34,7 @@ pub fn record(x32: cpal::Device, config: cpal::StreamConfig) -> cpal::Stream {
         writer.finalize().expect("Failed to finalize wav file");
     });
 
-    let err_fn = |err| eprintln!("Ar error occured on the audio stream: {}", err);
+    let err_fn = |err| eprintln!("An error occured on the audio stream: {}", err);
 
     let data_fn = move |data: &[f32], _: &cpal::InputCallbackInfo| {
         let total_samples = data.len();
